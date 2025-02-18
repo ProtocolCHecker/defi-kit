@@ -7,6 +7,7 @@ import * as compoundV2 from "./compound/v2"
 // import * as compoundV3 from "./compound/v3"
 import * as convex from "./convex"
 import * as cowSwap from "./cowSwap"
+import * as enzyme from "./enzyme"
 import * as lido from "./lido"
 import * as sky from "./sky"
 import * as rocketPool from "./rocketPool"
@@ -31,6 +32,7 @@ export const eth = annotateAll(
     // compound_v3: compoundV3.eth,
     convex: convex.eth,
     cowswap: cowSwap.eth,
+    enzyme: enzyme.eth,
     lido: lido.eth,
     sky: sky.eth,
     rocket_pool: rocketPool.eth,

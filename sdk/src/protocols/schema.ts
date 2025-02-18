@@ -7,6 +7,7 @@ import * as compoundV2 from "./compound/v2/schema"
 // import * as compoundV3 from "./compound/v3/schema"
 import * as convex from "./convex/schema"
 import * as cowSwap from "./cowSwap/schema"
+import * as enzyme from "./enzyme/schema"
 import * as lido from "./lido/schema"
 import * as sky from "./sky/schema"
 import * as rocketPool from "./rocketPool/schema"
@@ -29,6 +30,7 @@ export const eth = {
   // compound_v3: compoundV3.eth,
   convex: convex.eth,
   cowswap: cowSwap.eth,
+  enzyme: enzyme.eth,
   lido: lido.eth,
   sky: sky.eth,
   rocket_pool: rocketPool.eth,
