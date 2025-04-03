@@ -32,6 +32,12 @@ export default [
       "Welcome to The Stakingverse!\n\nA premier staking provider with competitive fees, MEV boost and state-of-the-art infrastructure.\n\nAs an official StakeWise partner, we are dedicated to perfecting the secure and decentralized nature of the V3 Protocol to multiple chains. And with a team of highly-experienced professionals, who have been on the front-line of blockchain technology for many years now, you will get the best service, APY and security in liquid staking.\n\nStake your LYX and ETH with The Best at stakingverse.io",
   },
   {
+    id: "0x1b3ce55dde0e0d4b9a200855406e7b14334c10b0",
+    name: "Allnodes",
+    description:
+      "Reliable non-custodial Validator run by the industry leader - Allnodes",
+  },
+  {
     id: "0x8216e50b1dd76faeb1ff4cafaba6790ea71910df",
     name: "Data Nexus",
     description:
@@ -39,21 +45,21 @@ export default [
   },
   {
     id: "0x663580b3edad914d0b59cea88616f06278d42bb2",
-    name: "𓃵 onchainaustria.at",
+    name: "onchainaustria.at",
     description:
-      "onchainaustria is a registered Austrian association and thriving crypto community. We operate as a node operator with a low fee structure and a highly redundant technical setup.\n\nWe are offering native crypto staking. Our members benefit from a collaborative environment where we share knowledge and optimize crypto investments.\n\nhttps://onchainaustria.at/",
-  },
-  {
-    id: "0xb46dba422bcf7f113da2eeb41c0e2cc6298d6bba",
-    name: "Blockscape Super Early Bird",
-    description:
-      "Institutional-grade staking for everyone made by Blockscape in Switzerland. As an early staker, you benefit from a lower commission fee of just 4%, while still enjoying the same levels of security and reliability. We are pioneering the distributed validator technology (DVT) in Stakewise with SSV.\nOur unique setup provides highest standards in security and reliability through a distributed DVT setup located in Canada, Germany, Singapore, and France. With more than 10.000 stakers and over $500.000.000 under management, Blockscape is one of the most reliable staking providers in the world.\nMoreover, we offer dedicated vaults for institutions with specific requirements. Reach out to us at: partner@blockscape.network\nor visit https://blockscape.network for more information.",
+      "onchainaustria is the first Austrian DAO-directed association (𓃵 Airdrop incoming!). We operate as a node operator (ETH, STRK, UNI) with low fees and a highly redundant infrastructure.\n\nWe are a thriving Austrian crypto community, dedicated to enabling our members to participate in and support the decentralization of DLT networks.\n\nJoin us and become part of a collaborative environment driving the future of decentralization!\n\n🔗 onchainaustria.at",
   },
   {
     id: "0x5610297eb32542b8f13378fe7d783dcb1ac3b1a1",
     name: "SenseiNode",
     description:
       "SenseiNode is the first institutional-grade blockchain infrastructure service provider in Latin America. We automate and simplify the deployment and monitoring of nodes on leading protocols, providing access to organizations looking to build their blockchain infrastructure with a high availability and low total cost of ownership.",
+  },
+  {
+    id: "0xb46dba422bcf7f113da2eeb41c0e2cc6298d6bba",
+    name: "Blockscape Super Early Bird",
+    description:
+      "Institutional-grade staking for everyone made by Blockscape in Switzerland. As an early staker, you benefit from a lower commission fee of just 4%, while still enjoying the same levels of security and reliability. We are pioneering the distributed validator technology (DVT) in Stakewise with SSV.\nOur unique setup provides highest standards in security and reliability through a distributed DVT setup located in Canada, Germany, Singapore, and France. With more than 10.000 stakers and over $500.000.000 under management, Blockscape is one of the most reliable staking providers in the world.\nMoreover, we offer dedicated vaults for institutions with specific requirements. Reach out to us at: partner@blockscape.network\nor visit https://blockscape.network for more information.",
   },
   {
     id: "0x99510bfc5d420cd3c41458f4692b1c3321908734",
@@ -73,15 +79,9 @@ export default [
   },
   {
     id: "0x96fb413349cb4ec17410df929898ae9c0e56ae40",
-    name: "Blockshard Pioneers Vault ",
+    name: "Blockshard DVT Pioneers Vault",
     description:
-      "Leading vault featuring a strategic blend of DVT and vanilla validators. Around 50% are managed with SSV and Obol, employing highly skilled and experienced operators. \n\nThe remaining 50% are run on our advanced, high-availability system. The validator client is connected to five Ethereum nodes and uses Web3Signer to protect validator keys, ensuring enhanced reliability and security.\n\nA competitive fee of only 3.5% on rewards makes this vault a prudent choice for stakers. ",
-  },
-  {
-    id: "0x1b3ce55dde0e0d4b9a200855406e7b14334c10b0",
-    name: "Allnodes",
-    description:
-      "Reliable non-custodial Validator run by the industry leader - Allnodes",
+      "A premier vault utilizing Distributed Validator Technology (DVT) for enhanced security and resilience. All validators are operated in-house using SSV, with plans to also incorporate Obol.\n\nOnce StakeWise enables the feature for distributing additional incentives for vault operators, we will share 90% of the rewards earned from SSV Network’s incentivized mainnet with our stakers - boosting the vault’s APR to over 10%. We anticipate similar incentives from Obol once its token becomes transferable, and we will add it as a DVT solution accordingly. \n\nAs the DVT ecosystem evolves, we remain committed to integrating promising new DVT solutions once they reach maturity and viability.\n\nWith a competitive 3.5% fee on rewards, this vault offers a secure, efficient, and high-reward staking solution for ETH holders.",
   },
   {
     id: "0x05e393ec11d0197a88d84457908edd4ff235f323",
@@ -90,22 +90,16 @@ export default [
       "Stakin (https://stakin.com) provides institutional-grade non-custodial staking services and Web3 infrastructure. We operate on more than 40 blockchain networks including Ethereum, with 10,000+ ETH validators.",
   },
   {
-    id: "0x7eed3ea8d83ba4ccc1b20674f46825ece2fce594",
-    name: "Fox & Yaga",
+    id: "0xdbdee04c72a02a740b9f26ada9203582c8a99daf",
+    name: "Chorus One - Obol DV vault",
     description:
-      "Fox & Yaga is a collaboration vault on StakeWise dedicated to securing Ethereum while supporting the growth of Yaga, a unique jewelry brand. This initiative combines the strength of decentralized finance with a passion for fostering local businesses, making it a beacon of community-driven progress in the crypto space.",
+      'This vault represents a distributed validator cluster , using Obol\'s DV technology to run the validators across multiple nodes. As a staker, you can expect higher uptime, decreased slashing risk, and a meaningful contribution to the decentralization of the Ethereum network.\n\nBy staking with an Obol DV, you automatically participate in the Obol Contributions initiative, contributing 1% of staking rewards to the "1% for Decentralization" retroactive funding model. Your contributions will be tracked and recognized by Obol and can be viewed on our staking dApp, OPUS Pool.',
   },
   {
     id: "0x91211a4965e75152cb549b308f8ba398c3ab337e",
     name: "Verse ETH Staking",
     description:
       "Earn rewards by staking your ETH in the Verse Ecosystem vault",
-  },
-  {
-    id: "0xdbdee04c72a02a740b9f26ada9203582c8a99daf",
-    name: "Chorus One - Obol DV vault",
-    description:
-      'This vault represents a distributed validator cluster , using Obol\'s DV technology to run the validators across multiple nodes. As a staker, you can expect higher uptime, decreased slashing risk, and a meaningful contribution to the decentralization of the Ethereum network.\n\nBy staking with an Obol DV, you automatically participate in the Obol Contributions initiative, contributing 1% of staking rewards to the "1% for Decentralization" retroactive funding model. Your contributions will be tracked and recognized by Obol and can be viewed on our staking dApp, OPUS Pool.',
   },
   {
     id: "0xb0fd1783826ce1a254ba8d5c409b267238faa9cd",
@@ -123,12 +117,6 @@ export default [
     id: "0x3102b4013cb506481e959c8f4500b994d2bff22e",
     name: "BRAZILPRACIMA",
     description: "Independent solo operator since genesis",
-  },
-  {
-    id: "0x64f2907f92631619ed7ea510982835f9e1024767",
-    name: "AutoStake ⚡️ 1% fee forever",
-    description:
-      "Slash insurance backed by a SAFU fund.\nDecentralized infrastructure powered by Distributed Validator Technology. \nConnect with us at: https://linktr.ee/autostake",
   },
   {
     id: "0x9c29c571847a68a947acec8bacd303e36bc72ec5",
@@ -207,5 +195,11 @@ export default [
     name: "Stakin - Full MEV",
     description:
       "Stakin (https://stakin.com) provides institutional-grade non-custodial staking services and Web3 infrastructure. We operate on more than 40 blockchain networks including Ethereum, with 10,000+ ETH validators.",
+  },
+  {
+    id: "0x7eed3ea8d83ba4ccc1b20674f46825ece2fce594",
+    name: "Fox & Yaga",
+    description:
+      "Fox & Yaga is a collaboration vault on StakeWise dedicated to securing Ethereum while supporting the growth of Yaga, a unique jewelry brand. This initiative combines the strength of decentralized finance with a passion for fostering local businesses, making it a beacon of community-driven progress in the crypto space.",
   },
 ] as const

@@ -52,7 +52,7 @@ export const contracts = {
       rewarder: "0x59D66C58E83A26d6a0E35114323f65c3945c89c1",
       claimZapV3: "0x5b2364fD757E262253423373E4D57C5c011Ad7F4",
     },
-    balancer: {
+    balancerV2: {
       relayer: "0x35Cea9e57A393ac66Aaa7E25C391D52C74B5648f",
       relayerLibrary: "0xeA66501dF1A00261E3bB79D1E90444fc6A186B62",
       vault: "0xba12222222228d8ba445958a75a0704d566bf2c8",
@@ -61,6 +61,10 @@ export const contracts = {
       minter: "0x239e55F427D44C3cc793f49bFB507ebe76638a2b",
       veBal: "0xC128a9954e6c874eA3d62ce62B468bA073093F25",
       feeDistributor: "0xD3cf852898b21fc233251427c2DC93d3d604F3BB",
+    },
+    circleV1: {
+      tokenMessenger: "0xBd3fa81B58Ba92a82136038B25aDec7066af3155",
+      messageTransmitter: "0x0a992d191DEeC32aFe36203Ad87D7d289a738F81",
     },
     compoundV2: {
       comptroller: "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
@@ -134,6 +138,10 @@ export const contracts = {
       usds: "0xdC035D45d973E3EC169d2276DDab16f1e407384F",
       sUsds: "0xa3931d71877C0E7a3148CB7Eb4463524FEc27fbD",
       stakingRewards: "0x0650CAF159C5A49f711e8169D4336ECB9b950275",
+      psmUsdcSdai: "0x5803199F1085d52D1Bb527f24Dc1A2744e80A979",
+      psmUsdcSusds: "0xd0A61F2963622e992e6534bde4D52fd0a89F39E0",
+      sUsdc: "0xBc65ad17c5C0a2A4D159fa5a503f4992c7B545FE",
+      UsdsPsmWrapper: "0xA188EEC8F81263234dA3622A406892F3D630f98c",
     },
     stader: {
       stakingPoolManager: "0xcf5EA1b38380f6aF39068375516Daf40Ed70D299",
@@ -161,11 +169,9 @@ export const contracts = {
     gnoXdaiBridge: "0x4aa42145Aa6Ebf72e164C9bBC74fbD3788045016",
     ambEthXdai: "0x4C36d2919e407f0Cc2Ee3c993ccF8ac26d9CE64e",
     optDaiBridge: "0x10E6593CDda8c58a1d0f14C5164B376352a55f2F",
-    circleTokenMessenger: "0xBd3fa81B58Ba92a82136038B25aDec7066af3155",
     optGateway: "0x99C9fc46f92E8a1c0deC1b1747d010903E884bE1",
     arbDaiGateway: "0xD3B5b60020504bc3489D6949d545893982BA3011",
     arbErc20Gateway: "0xa3A7B6F88361F48403514059F1F16C8E78d60EeC",
-    circleMessageTransmitter: "0x0a992d191DEeC32aFe36203Ad87D7d289a738F81",
     l1HopCctp: "0x7e77461CA2a9d82d26FD5e0Da2243BF72eA45747",
     hopDaiBridge: "0x3d4Cc8A61c7528Fd86C55cfe061a78dCBA48EDd1",
     arbL1GatewayRouter: "0x72Ce9c846789fdB6fC1f34aC4AD25Dd9ef7031ef",
@@ -176,13 +182,14 @@ export const contracts = {
       wrappedTokenGatewayV3: "0x7B9c12915c594a68dE96201Cbdc79147F09da278",
       aGnoWXDAI: "0xd0Dd6cEF72143E22cCED4867eb0d5F2328715533",
       variableDebtWXDAI: "0x281963D7471eCdC3A2Bd4503e24e89691cfe420D",
+      protocolDataProviderV3: "0x57038C3e3Fe0a170BB72DE2fD56E98e4d1a69717",
     },
     aura: {
       booster: "0x98Ef32edd24e2c92525E59afc4475C1242a30184",
       rewardPoolDepositWrapper: "0x0Fec3d212BcC29eF3E505B555D7a7343DF0B7F76",
       rewarder: "0x14A81C9283CC16897DaA3f466847Baa260b770eB",
     },
-    balancer: {
+    balancerV2: {
       vault: "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
       minter: "0xA8920455934Da4D853faac1f94Fe7bEf72943eF1",
       relayer: "0x2163c2FcD0940e84B8a68991bF926eDfB0Cd926C",
@@ -208,6 +215,9 @@ export const contracts = {
     stakeWiseV3: {
       vault: "0x00c3C5227402BC4cF383Ae2E6931394dD1e720B4", // GnoVault (Implementation)
     },
+    uniswapV3: {
+      positionsNft: "0xAE8fbE656a77519a7490054274910129c9244FA3",
+    },
     comp: "0xDf6FF92bfDC1e8bE45177DC1f4845d391D3ad8fD",
     gno: "0x9C58BAcC331c9aa871AFD802DB6379a98e80CEdb",
     usdc: "0xDDAfbb505ad214D7b80b1f830fcCc89B60fb7A83",
@@ -223,19 +233,24 @@ export const contracts = {
       wrappedTokenGatewayV3: "0x5760E34c4003752329bC77790B1De44C2799F8C3",
       aArbWeth: "0xe50fA9b3c56FfB159cB0FCA61F5c9D750e8128c8",
       variableDebtWeth: "0x0c84331e39d6658Cd6e6b9ba04736cC4c4734351",
+      protocolDataProviderV3: "0x14496b405D62c24F91f04Cda1c69Dc526D56fDE5",
     },
     aura: {
       booster: "0x98Ef32edd24e2c92525E59afc4475C1242a30184",
       rewardPoolDepositWrapper: "0x6b02fEFd2F2e06f51E17b7d5b8B20D75fd6916be",
       rewarder: "0x40bF10900a55c69c9dADdc3dC52465e01AcEF4A4",
     },
-    balancer: {
+    balancerV2: {
       vault: "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
       gauge: "0x260cbb867359a1084eC97de4157d06ca74e89415",
       bpt: "0x9791d590788598535278552EEcD4b211bFc790CB",
       minter: "0xc3ccacE87f6d3A81724075ADcb5ddd85a8A1bB68",
       relayer: "0x9B892E515D2Ab8869F17488d64B3b918731cc70d",
       relayerLibrary: "0x4b7b369989e613ff2C65768B7Cf930cC927F901E",
+    },
+    circleV1: {
+      tokenMessenger: "0x19330d10D9Cc8751218eaf51E8885D058642E08A",
+      messageTransmitter: "0xC30362313FBBA5cf9163F0bb16a0e01f01A896ca",
     },
     compoundV3: {
       cUsdcV3: "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
@@ -244,10 +259,12 @@ export const contracts = {
     cowSwap: {
       orderSigner: "0x23dA9AdE38E4477b23770DeD512fD37b12381FAB",
     },
+    uniswapV3: {
+      positionsNft: "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+    },
     weth: "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+    usdc: "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
     gatewayRouter: "0x5288c571Fd7aD117beA99bF60FE0846C4E84F933",
-    circleTokenMessenger: "0x19330d10D9Cc8751218eaf51E8885D058642E08A",
-    circleMessageTransmitter: "0xC30362313FBBA5cf9163F0bb16a0e01f01A896ca",
     l2HopCctp: "0x6504BFcaB789c35325cA4329f1f41FaC340bf982",
     hopDaiWrapper: "0xe7F40BF16AB09f4a6906Ac2CAA4094aD2dA48Cc2",
   },
@@ -257,13 +274,14 @@ export const contracts = {
       wrappedTokenGatewayV3: "0x60eE8b61a13c67d0191c851BEC8F0bc850160710",
       aOptWeth: "0xe50fA9b3c56FfB159cB0FCA61F5c9D750e8128c8",
       variableDebtWeth: "0x0c84331e39d6658Cd6e6b9ba04736cC4c4734351",
+      protocolDataProviderV3: "0x14496b405D62c24F91f04Cda1c69Dc526D56fDE5",
     },
     aura: {
       booster: "0x98Ef32edd24e2c92525E59afc4475C1242a30184",
       rewardPoolDepositWrapper: "0x51b6e0ac6D6435650748513C71db453F96749fe1",
       rewarder: "0xe350DFC963445F3B64a4229d019787491a58F8B9",
     },
-    balancer: {
+    balancerV2: {
       vault: "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
       gauge: "0xA30992B40a0cb4B2Da081ddBd843f9CcE25c2fe3",
       bpt: "0x7B50775383d3D6f0215A8F290f2C9e2eEBBEceb2",
@@ -271,15 +289,21 @@ export const contracts = {
       relayer: "0x015ACA20a1422F3c729086c17f15F10e0CfbC75A",
       relayerLibrary: "0xA69E0Ccf150a29369D8Bbc0B3f510849dB7E8EEE",
     },
+    circleV1: {
+      tokenMessenger: "0x2B4069517957735bE00ceE0fadAE88a26365528f",
+      messageTransmitter: "0x4D41f22c5a0e5c74090899E5a8Fb597a8842b3e8",
+    },
     compoundV3: {
       cUsdcV3: "0x2e44e174f7D53F0212823acC11C01A11d58c5bCB",
       cometRewards: "0x443EA0340cb75a160F31A440722dec7b5bc3C2E9",
     },
+    uniswapV3: {
+      positionsNft: "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+    },
     weth: "0x4200000000000000000000000000000000000006",
-    circleTokenMessenger: "0x2B4069517957735bE00ceE0fadAE88a26365528f",
+    usdc: "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85",
     daiTokenBridge: "0x467194771dAe2967Aef3ECbEDD3Bf9a310C76C65",
     optimismBridge: "0x4200000000000000000000000000000000000010",
-    circleMessageTransmitter: "0x4D41f22c5a0e5c74090899E5a8Fb597a8842b3e8",
     l2HopCctp: "0x469147af8Bde580232BE9DC84Bb4EC84d348De24",
     hopDaiWrapper: "0xb3C68a491608952Cb1257FC9909a537a0173b63B",
   },
@@ -289,13 +313,14 @@ export const contracts = {
       wrappedTokenGatewayV3: "0x729b3EA8C005AbC58c9150fb57Ec161296F06766",
       aBasWeth: "0xD4a0e0b9149BCee3C920d2E00b5dE09138fd8bb7",
       variableDebtWeth: "0x24e6e0795b3c7c71D965fCc4f371803d1c1DcA1E",
+      protocolDataProviderV3: "0xC4Fcf9893072d61Cc2899C0054877Cb752587981",
     },
     aura: {
       booster: "0x98Ef32edd24e2c92525E59afc4475C1242a30184",
       rewardPoolDepositWrapper: "0xa9952C914D86f896c53Bf17125c4104Cc058008E",
       rewarder: "0xcCAC11368BDD522fc4DD23F98897712391ab1E00",
     },
-    balancer: {
+    balancerV2: {
       vault: "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
       gauge: "0x8D118063B521e0CB9947A934BE90f7e32d02b158",
       bpt: "0xC771c1a5905420DAEc317b154EB13e4198BA97D0",
@@ -303,23 +328,28 @@ export const contracts = {
       relayer: "0x7C3C773C878d2238a9b64d8CEE02377BF07ED06a",
       relayerLibrary: "0x82416Ce6eA7dD4923d4A3ED70a79B4A432a382C4",
     },
+    circleV1: {
+      tokenMessenger: "0x1682Ae6375C4E4A97e4B583BC394c861A46D8962",
+      messageTransmitter: "0xAD09780d193884d503182aD4588450C416D6F9D4",
+    },
     compoundV3: {
       cUsdcV3: "0xb125E6687d4313864e53df431d5425969c15Eb2F",
       cometRewards: "0x123964802e6ABabBE1Bc9547D72Ef1B69B00A6b1",
     },
+    uniswapV3: {
+      positionsNft: "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+    },
+    usdc: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
     weth: "0x4200000000000000000000000000000000000006",
-    circleTokenMessenger: "0x1682Ae6375C4E4A97e4B583BC394c861A46D8962",
-    circleMessageTransmitter: "0xAD09780d193884d503182aD4588450C416D6F9D4",
     l2HopCctp: "0xe7F40BF16AB09f4a6906Ac2CAA4094aD2dA48Cc2",
   },
 } as const satisfies EthSdkConfig["contracts"]
 
 export default defineConfig({
   rpc: {
-    mainnet: "https://rpc.ankr.com/eth",
+    mainnet: "https://ethereum-rpc.publicnode.com",
     gnosis: "https://rpc.gnosischain.com/",
-    //gnosis: "https://rpc.ankr.com/gnosis"
-    optimism: "https://rpc.ankr.com/optimism",
+    optimism: "https://optimism-rpc.publicnode.com",
     arbitrumOne: "https://arb1.arbitrum.io/rpc",
     base: "https://base-rpc.publicnode.com",
   },

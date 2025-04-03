@@ -2129,4 +2129,36 @@ export default [
     ],
     rewarder: "0x6C9d0252811c7213c2a8D7Ecf9797A7bA8Ad50a6",
   },
+  {
+    name: "DVstETH/wstETH",
+    id: "247",
+    bpt: "0x632aafC2D3D2cA1764E702aa25c065c273Cd08eD",
+    tokens: [
+      {
+        address: "0x5E362eb2c0706Bd1d134689eC75176018385430B",
+        symbol: "DVstETH",
+      },
+      {
+        address: "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+        symbol: "wstETH",
+      },
+    ],
+    rewarder: "0x53c21ED0B4dFD8Be6264717B831Ea9529bAc874d",
+  },
+  {
+    name: "B-sdBAL-STABLE",
+    id: "249",
+    bpt: "0x2d011aDf89f0576C9B722c28269FcB5D50C2d179",
+    tokens: [
+      {
+        address: "0x5c6Ee304399DBdB9C8Ef030aB642B10820DB8F56",
+        symbol: "B-80BAL-20WETH",
+      },
+      {
+        address: "0xF24d8651578a55b0C119B9910759a351A3458895",
+        symbol: "sdBal",
+      },
+    ],
+    rewarder: "0xdb407aD592f0563250b55261c37e029152128f18",
+  },
 ] as const
