@@ -90,25 +90,3 @@ export const base = annotateAll(
   },
   "base"
 )
-
-export {
-  aaveV2,
-  aaveV3,
-  ankr,
-  aura,
-  balancerV2,
-  compoundV2,
-  compoundV3,
-  convex,
-  cowSwap,
-  enzyme,
-  lido,
-  myso,
-  sky,
-  rocketPool,
-  spark,
-  stader,
-  stakeWiseV2,
-  stakeWiseV3,
-  uniswapV3
-}
