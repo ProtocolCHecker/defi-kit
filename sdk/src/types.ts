@@ -21,6 +21,7 @@ export type ProtocolActions = {
   delegate?: AllowFunction
   bridge?: AllowFunction
   receive?: AllowFunction
+  takeQuote?: AllowFunction
 }
 
 export type ActionName = keyof ProtocolActions

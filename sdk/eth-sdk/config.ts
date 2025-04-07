@@ -119,6 +119,9 @@ export const contracts = {
     morpho: {
       morphoBlue: "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
     },
+    myso: {
+      router: '0x70B4B4991B21AC596CB9bC416B21f4B848E24ac5',
+    },
     rocketPool: {
       storage: "0x1d8f8f00cfa6758d7bE78336684788Fb0ee0Fa46",
       rEth: "0xae78736Cd615f374D3085123A210448E74Fc6393",

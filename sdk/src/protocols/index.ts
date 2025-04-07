@@ -9,6 +9,7 @@ import * as convex from "./convex"
 import * as cowSwap from "./cowSwap"
 import * as enzyme from "./enzyme"
 import * as lido from "./lido"
+import * as myso from "./myso"
 import * as sky from "./sky"
 import * as rocketPool from "./rocketPool"
 import * as spark from "./spark"
@@ -34,6 +35,7 @@ export const eth = annotateAll(
     cowswap: cowSwap.eth,
     enzyme: enzyme.eth,
     lido: lido.eth,
+    myso: myso.eth,
     sky: sky.eth,
     rocket_pool: rocketPool.eth,
     spark: spark.eth,
