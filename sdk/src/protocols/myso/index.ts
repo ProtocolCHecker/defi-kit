@@ -4,5 +4,9 @@ import {
 
 
 export const eth = {
-  takeQuote,
+  takeQuote: async (
+    { underlyingTokens }: { underlyingTokens: (`0x${string}`)[] }
+  ) => {
+    return takeQuote({ underlyingTokens })
+  }
 }

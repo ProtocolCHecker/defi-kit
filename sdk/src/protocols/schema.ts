@@ -9,6 +9,7 @@ import * as convex from "./convex/schema"
 import * as cowSwap from "./cowSwap/schema"
 import * as enzyme from "./enzyme/schema"
 import * as lido from "./lido/schema"
+import * as myso from "./myso/schema"
 import * as sky from "./sky/schema"
 import * as rocketPool from "./rocketPool/schema"
 import * as spark from "./spark/schema"
@@ -32,6 +33,7 @@ export const eth = {
   cowswap: cowSwap.eth,
   enzyme: enzyme.eth,
   lido: lido.eth,
+  myso: myso.eth,
   sky: sky.eth,
   rocket_pool: rocketPool.eth,
   spark: spark.eth,

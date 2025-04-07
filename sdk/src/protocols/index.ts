@@ -103,12 +103,12 @@ export {
   cowSwap,
   enzyme,
   lido,
+  myso,
   sky,
   rocketPool,
   spark,
   stader,
   stakeWiseV2,
   stakeWiseV3,
-  uniswapV3,
-  myso,
+  uniswapV3
 }
