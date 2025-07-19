@@ -1,5 +1,96 @@
 # Changelog
 
+## [2.18.0](https://github.com/karpatkey/defi-kit/compare/v2.17.3...v2.18.0) (2025-07-18)
+
+
+### Features
+
+* Circle CCTP v2 ([#453](https://github.com/karpatkey/defi-kit/issues/453)) ([6e153b1](https://github.com/karpatkey/defi-kit/commit/6e153b1ce95bf94682d5e4044a040163942dec66))
+
+## [2.17.3](https://github.com/karpatkey/defi-kit/compare/v2.17.2...v2.17.3) (2025-07-17)
+
+
+### Bug Fixes
+
+* protocol updates [nightly] ([#450](https://github.com/karpatkey/defi-kit/issues/450)) ([3913801](https://github.com/karpatkey/defi-kit/commit/39138016428048bfa29258e3b343c258eda830f3))
+
+## [2.17.2](https://github.com/karpatkey/defi-kit/compare/v2.17.1...v2.17.2) (2025-07-10)
+
+
+### Bug Fixes
+
+* xDai Bridge Update ([#448](https://github.com/karpatkey/defi-kit/issues/448)) ([84de5b2](https://github.com/karpatkey/defi-kit/commit/84de5b25a3abd819238218f46aadab2b7c5589fe))
+
+## [2.17.0](https://github.com/karpatkey/defi-kit/compare/v2.16.0...v2.17.0) (2025-07-02)
+
+
+### Features
+
+* update zodiac-roles-sdk to v3 ([#443](https://github.com/karpatkey/defi-kit/issues/443)) ([9de2f71](https://github.com/karpatkey/defi-kit/commit/9de2f71c03bddae952cce627d0103c0ead4d7e48))
+
+## [2.16.0](https://github.com/karpatkey/defi-kit/compare/v2.15.8...v2.16.0) (2025-06-19)
+
+
+### Features
+
+* Add CowSwap to Base ([#440](https://github.com/karpatkey/defi-kit/issues/440)) ([538baa6](https://github.com/karpatkey/defi-kit/commit/538baa63ba0569e51cd9ee61a768f1cedbc5a844))
+
+## [2.15.8](https://github.com/karpatkey/defi-kit/compare/v2.15.7...v2.15.8) (2025-06-19)
+
+
+### Bug Fixes
+
+* protocol updates [nightly] ([#437](https://github.com/karpatkey/defi-kit/issues/437)) ([215b95e](https://github.com/karpatkey/defi-kit/commit/215b95e53d7aa55e11d5ad06cf88ff5d4c27087a))
+
+## [2.15.7](https://github.com/karpatkey/defi-kit/compare/v2.15.6...v2.15.7) (2025-05-29)
+
+
+### Bug Fixes
+
+* protocol updates [nightly] ([#435](https://github.com/karpatkey/defi-kit/issues/435)) ([9c6fcf3](https://github.com/karpatkey/defi-kit/commit/9c6fcf32ffa138bf4d7f9360f6253455ebface88))
+
+## [2.15.6](https://github.com/karpatkey/defi-kit/compare/v2.15.5...v2.15.6) (2025-05-21)
+
+
+### Bug Fixes
+
+* Aave v3 Wrapped Token Gateway v3 update on GC ([#433](https://github.com/karpatkey/defi-kit/issues/433)) ([0cfc489](https://github.com/karpatkey/defi-kit/commit/0cfc489b8cce6d4f381fdfc7e1f02086c2dc2f85))
+
+## [2.15.5](https://github.com/karpatkey/defi-kit/compare/v2.15.4...v2.15.5) (2025-05-21)
+
+
+### Bug Fixes
+
+* protocol updates [nightly] ([#431](https://github.com/karpatkey/defi-kit/issues/431)) ([3707d74](https://github.com/karpatkey/defi-kit/commit/3707d7400d3be6a707ee4986a53baccfc291db3c))
+
+## [2.15.4](https://github.com/karpatkey/defi-kit/compare/v2.15.3...v2.15.4) (2025-05-19)
+
+
+### Bug Fixes
+
+* protocol updates [nightly] ([#429](https://github.com/karpatkey/defi-kit/issues/429)) ([e41ee95](https://github.com/karpatkey/defi-kit/commit/e41ee959f21dd7511f450ad6dd64fefaadbd7889))
+
+## [2.15.3](https://github.com/karpatkey/defi-kit/compare/v2.15.2...v2.15.3) (2025-04-23)
+
+
+### Bug Fixes
+
+* Update Aave v3 Wrapped Token Gateway addresses ([#427](https://github.com/karpatkey/defi-kit/issues/427)) ([98af80f](https://github.com/karpatkey/defi-kit/commit/98af80f42593bccd3c899e6af20db5a1b6065783))
+
+## [2.15.2](https://github.com/karpatkey/defi-kit/compare/v2.15.1...v2.15.2) (2025-04-23)
+
+
+### Bug Fixes
+
+* protocol updates [nightly] ([#423](https://github.com/karpatkey/defi-kit/issues/423)) ([c550599](https://github.com/karpatkey/defi-kit/commit/c55059985bd6110909b497bdaf7f10787e27c635))
+
+## [2.15.1](https://github.com/karpatkey/defi-kit/compare/v2.15.0...v2.15.1) (2025-04-07)
+
+
+### Bug Fixes
+
+* Remove Balancer v2 threshold for GC pools ([#424](https://github.com/karpatkey/defi-kit/issues/424)) ([1840f57](https://github.com/karpatkey/defi-kit/commit/1840f57a31d26b95c45c85e8b4485ad5ef0a3a83))
+
 ## [2.15.0](https://github.com/karpatkey/defi-kit/compare/v2.14.1...v2.15.0) (2025-04-01)
 
 

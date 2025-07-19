@@ -14,6 +14,34 @@ export default [
     symbol: "CHIBI",
   },
   {
+    address: "0x63E939C1c139C8F477a53a2AF6BB3810959Ea199",
+    symbol: "GEKKOU",
+  },
+  {
+    address: "0xd6A2B3B84489020737E9058c549108F5C4b7830d",
+    symbol: "GEKKOU",
+  },
+  {
+    address: "0x9a960Cf8a8242B895CEC756F12da6faef09Eac30",
+    symbol: "RBase",
+  },
+  {
+    address: "0x959143611C63C1fa693A2e0771eD122D1574F576",
+    symbol: "test2",
+  },
+  {
+    address: "0x0CeC55550de5282ee833Be61031ebd7862db28D9",
+    symbol: "WAGMI",
+  },
+  {
+    address: "0xAC0B7A9a46D7E072086C066341FB5f2978E45832",
+    symbol: "KEKERL",
+  },
+  {
+    address: "0x70819f1a8b2e9D7279b8353c316c15a8fb66755b",
+    symbol: "BUNNY",
+  },
+  {
     address: "0x18C77ecf929eD923E87315FdD2d76Ec2D9EBe793",
     symbol: "basedAI",
   },
@@ -183,14 +211,6 @@ export default [
     symbol: "D.O.G.E.",
   },
   {
-    address: "0xfDc6aBaA69f0df71FF4Bb6BdFeC34188796Ee07A",
-    symbol: "GrokCoin",
-  },
-  {
-    address: "0xCfbDAA56F1945e377fFdF38a5612c37f48819927",
-    symbol: "TRUMP",
-  },
-  {
     address: "0x34f4a8efCB8ff833a8052E1C0725324b947ab3A0",
     symbol: "MVP",
   },
@@ -201,6 +221,10 @@ export default [
   {
     address: "0xddEb793839e4c2b5FfE80008DE7f4521da67Cab4",
     symbol: "BSE",
+  },
+  {
+    address: "0x19bF54d64bc776532fF03937b662226E4af59517",
+    symbol: "MAGA",
   },
   {
     address: "0x13137B72bC9822bD2800086187033693017023A6",
@@ -231,10 +255,6 @@ export default [
     symbol: "BSo",
   },
   {
-    address: "0x19bF54d64bc776532fF03937b662226E4af59517",
-    symbol: "MAGA",
-  },
-  {
     address: "0x5fF986De80Fc8502eA9293B8c06EF22b1e3f11e9",
     symbol: "BINU",
   },
@@ -251,10 +271,6 @@ export default [
     symbol: "TOIN",
   },
   {
-    address: "0xFe0c0B15798B8c9107CD4aa556A87Eb031263e8b",
-    symbol: "AETX",
-  },
-  {
     address: "0xe1f916E805F0E8ce0eE643882BA5eDA2639a8190",
     symbol: "OPIUM",
   },
@@ -265,6 +281,10 @@ export default [
   {
     address: "0x0419856F551fec5AA8a18d2A05090A93BbE62071",
     symbol: "ARTTO",
+  },
+  {
+    address: "0xFe0c0B15798B8c9107CD4aa556A87Eb031263e8b",
+    symbol: "AETX",
   },
   {
     address: "0x221D4820602ce80F486a3b6348e364F32D14550b",
@@ -307,6 +327,10 @@ export default [
     symbol: "Bera",
   },
   {
+    address: "0xCfbDAA56F1945e377fFdF38a5612c37f48819927",
+    symbol: "TRUMP",
+  },
+  {
     address: "0x5325FB838317734F9988C09a28667ACeed01B06f",
     symbol: "BBRETT",
   },
@@ -323,6 +347,10 @@ export default [
     symbol: "PEPE",
   },
   {
+    address: "0x73ff886DD0D6eb66d96719BA57318Ba23113d12e",
+    symbol: "XRP",
+  },
+  {
     address: "0x55782f9c2C8Dd6f5be673826C9fb0039584E5D4B",
     symbol: "BBB",
   },
@@ -333,6 +361,10 @@ export default [
   {
     address: "0xF8fA6ef4aCA0B431Da07FEfe88c32e4D5080Ae91",
     symbol: "H.J.Res.109",
+  },
+  {
+    address: "0x5F2ac4465192243781a281a1ed023649811687F5",
+    symbol: "BASE",
   },
   {
     address: "0x0DB235C1e98821AeA3B3a97c3F6537EcF1a53150",
@@ -395,16 +427,16 @@ export default [
     symbol: "SEA",
   },
   {
+    address: "0x3bA4F33bE14540FBD45313633f43487aB1D802ce",
+    symbol: "NEZHA",
+  },
+  {
     address: "0xb74B7afc123F58787886D9e65E86D17FbDD78e17",
     symbol: "OFFICIAL",
   },
   {
     address: "0x2296278321c0Bb58422d77226cD6ca0759b18480",
     symbol: "PEPE",
-  },
-  {
-    address: "0x5F2ac4465192243781a281a1ed023649811687F5",
-    symbol: "BASE",
   },
   {
     address: "0x5c5EbFa9ffE0D09c2b9F3e1d802c5Ff2Ff2Dd5fe",
@@ -447,6 +479,10 @@ export default [
     symbol: "FREE",
   },
   {
+    address: "0xaC9Fe5B4eBFd771bc3286D4Df4050CDE4e6496f6",
+    symbol: "NIL",
+  },
+  {
     address: "0xE0E634A863f582B86BBAEfFfC3412D01DE186a39",
     symbol: "BASE",
   },
@@ -457,6 +493,10 @@ export default [
   {
     address: "0x801F3F79F57f92f9E4cE449348f94CAD63dC5fdC",
     symbol: "Bitcat",
+  },
+  {
+    address: "0xeAC770a0767AE96582cb7422C22110cb961cD9F5",
+    symbol: "RSR",
   },
   {
     address: "0xec454689f5c155950B66467cF4089A3F167825ca",
@@ -503,6 +543,10 @@ export default [
     symbol: "ROBINHOOD",
   },
   {
+    address: "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+    symbol: "cbBTC",
+  },
+  {
     address: "0xeDa6192C1C1F17187DfF12bED547F754142CADaF",
     symbol: "MICA",
   },
@@ -523,10 +567,6 @@ export default [
     symbol: "KABOSU",
   },
   {
-    address: "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
-    symbol: "cbBTC",
-  },
-  {
     address: "0x479A9a51F164114F2aA903226015bd6eC3dE492c",
     symbol: "SWIFT",
   },
@@ -535,8 +575,16 @@ export default [
     symbol: "PIZZA",
   },
   {
+    address: "0x6921B130D297cc43754afba22e5EAc0FBf8Db75b",
+    symbol: "doginme",
+  },
+  {
     address: "0x532f27101965dd16442E59d40670FaF5eBB142E4",
     symbol: "BRETT",
+  },
+  {
+    address: "0x8F219E405f5Aa614424822130Db7A61322AC1255",
+    symbol: "Web3",
   },
   {
     address: "0xD5457DC852Bf0A1A3FD1fFfe9232D843B48FeEcc",
@@ -547,28 +595,20 @@ export default [
     symbol: "LUBIN",
   },
   {
-    address: "0x6921B130D297cc43754afba22e5EAc0FBf8Db75b",
-    symbol: "doginme",
-  },
-  {
     address: "0xc7799dfed9ec34e1D6E0D75fB56c284DDE40bAAc",
     symbol: "Trx",
-  },
-  {
-    address: "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b",
-    symbol: "VIRTUAL",
   },
   {
     address: "0x0f2c1C448a11204f69f1CbC2535937C88537d434",
     symbol: "RNT",
   },
   {
-    address: "0xAC1Bd2486aAf3B5C0fc3Fd868558b082a531B2B4",
-    symbol: "TOSHI",
-  },
-  {
     address: "0x0034E887cc70f67a9a54F31d1D5b52942dC6E965",
     symbol: "OBC",
+  },
+  {
+    address: "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b",
+    symbol: "VIRTUAL",
   },
   {
     address: "0x71CB212754c8a13f0B5773e93497ef04d9c4E175",
@@ -579,24 +619,24 @@ export default [
     symbol: "$78",
   },
   {
-    address: "0x6dc3d8FEe328CC54c46d3812d74a12aa739AabAB",
-    symbol: "MAGANOMICS",
+    address: "0xAC1Bd2486aAf3B5C0fc3Fd868558b082a531B2B4",
+    symbol: "TOSHI",
   },
   {
     address: "0x1bc0c42215582d5A085795f4baDbaC3ff36d1Bcb",
     symbol: "CLANKER",
   },
   {
+    address: "0x6dc3d8FEe328CC54c46d3812d74a12aa739AabAB",
+    symbol: "MAGANOMICS",
+  },
+  {
     address: "0x21186Cbb66dd349864B14c1210308b8839Be88BF",
     symbol: "EUR",
   },
   {
-    address: "0x937a1cFAF0A3d9f5Dc4D0927F72ee5e3e5F82a00",
-    symbol: "Cocoro",
-  },
-  {
-    address: "0x3f7C549f61F996cd0325deEe5e6DA584c5ec5A64",
-    symbol: "HBAR",
+    address: "0x1B68244B100A6713ca7F540697b1bE12148a8bf9",
+    symbol: "YES",
   },
   {
     address: "0x0D87E5E17C68Dd5dc346797bF4036DfA0bc947C7",
@@ -607,16 +647,20 @@ export default [
     symbol: "JOSEPH",
   },
   {
+    address: "0xb33Ff54b9F7242EF1593d2C9Bcd8f9df46c77935",
+    symbol: "FAI",
+  },
+  {
     address: "0x0b78aFfC8e5E542E50b2247302fC89A71B8b7824",
     symbol: "🍻 BEER",
   },
   {
-    address: "0x1B68244B100A6713ca7F540697b1bE12148a8bf9",
-    symbol: "YES",
-  },
-  {
     address: "0x320155582cC96A7c52F42779B047f341a6859F71",
     symbol: "B5",
+  },
+  {
+    address: "0x937a1cFAF0A3d9f5Dc4D0927F72ee5e3e5F82a00",
+    symbol: "Cocoro",
   },
   {
     address: "0x20fAD58A61c3B522FfDc819694D38653DCB0211F",
@@ -627,16 +671,20 @@ export default [
     symbol: "EURO24",
   },
   {
+    address: "0x22aF33FE49fD1Fa80c7149773dDe5890D3c76F3b",
+    symbol: "BNKR",
+  },
+  {
     address: "0x822330630F20C55FCdc15f680ab51EA3E868B861",
     symbol: "MEMEX",
   },
   {
-    address: "0x348409fa3651D4Cf8571dB6bDfaAdD3df35987cD",
-    symbol: "BILLY",
-  },
-  {
     address: "0x27D2DECb4bFC9C76F0309b8E88dec3a601Fe25a8",
     symbol: "BALD",
+  },
+  {
+    address: "0x348409fa3651D4Cf8571dB6bDfaAdD3df35987cD",
+    symbol: "BILLY",
   },
   {
     address: "0x3B94604b9230112D9a0c409885F459e89f98D104",
@@ -651,8 +699,8 @@ export default [
     symbol: "MEMERBIT",
   },
   {
-    address: "0xb33Ff54b9F7242EF1593d2C9Bcd8f9df46c77935",
-    symbol: "FAI",
+    address: "0x50dA645f148798F68EF2d7dB7C1CB22A6819bb2C",
+    symbol: "SPX",
   },
   {
     address: "0x7ca4d45a2b7223f968c9C58C9a7Ad0704Dbf4890",
@@ -667,20 +715,12 @@ export default [
     symbol: "BILLY",
   },
   {
-    address: "0x22aF33FE49fD1Fa80c7149773dDe5890D3c76F3b",
-    symbol: "BNKR",
-  },
-  {
-    address: "0x50dA645f148798F68EF2d7dB7C1CB22A6819bb2C",
-    symbol: "SPX",
+    address: "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed",
+    symbol: "DEGEN",
   },
   {
     address: "0x62AF5774B54D5186eF3f462fd6eD93BCe2B16e44",
     symbol: "CICADA",
-  },
-  {
-    address: "0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
-    symbol: "AIXBT",
   },
   {
     address: "0xeF6E6B6090B5eBc55504A3AeB8A0cB3C9d914909",
@@ -707,10 +747,6 @@ export default [
     symbol: "GAGSTER",
   },
   {
-    address: "0x0A507d26A6147630DC5EEbEfB6302572CfA1464F",
-    symbol: "AERC",
-  },
-  {
     address: "0xcB59edB40B86429e68535bf0EdbD0640F4771A47",
     symbol: "TAI",
   },
@@ -719,8 +755,8 @@ export default [
     symbol: "Byebit",
   },
   {
-    address: "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed",
-    symbol: "DEGEN",
+    address: "0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
+    symbol: "AIXBT",
   },
   {
     address: "0xE3086852A4B125803C815a158249ae468A3254Ca",
@@ -731,8 +767,20 @@ export default [
     symbol: "LONG",
   },
   {
+    address: "0x3ec2156D4c0A9CBdAB4a016633b7BcF6a8d68Ea2",
+    symbol: "DRB",
+  },
+  {
+    address: "0x940181a94A35A4569E4529A3CDfB74e38FD98631",
+    symbol: "AERO",
+  },
+  {
     address: "0xA4b17e73A8a79c0227804eFDDBa298dc8aaa82C7",
     symbol: "COPA",
+  },
+  {
+    address: "0x0A507d26A6147630DC5EEbEfB6302572CfA1464F",
+    symbol: "AERC",
   },
   {
     address: "0x17fBc025FD6a0C5913D6cB8213aF61E77a9ABE3c",
@@ -741,10 +789,6 @@ export default [
   {
     address: "0xC526e51CB74bF3F60690De0465504dc640C2F10B",
     symbol: "MELANIA",
-  },
-  {
-    address: "0x940181a94A35A4569E4529A3CDfB74e38FD98631",
-    symbol: "AERO",
   },
   {
     address: "0x777703eDD29D1cDB08bECb5feB50c5e3443fB90B",
@@ -759,20 +803,16 @@ export default [
     symbol: "BRKFST",
   },
   {
+    address: "0x0C03Ce270B4826Ec62e7DD007f0B716068639F7B",
+    symbol: "TIG",
+  },
+  {
     address: "0x2960A147BbEC2a858366Ae4e94aA496012c69363",
     symbol: "LNCH",
   },
   {
-    address: "0x90d81fc9817d00C1c01c7D8735D5A80cee1e341C",
-    symbol: "MTS",
-  },
-  {
     address: "0x22066D8264C0758FE020968759dF5F38B2C1F9ce",
     symbol: "ELON",
-  },
-  {
-    address: "0x0C03Ce270B4826Ec62e7DD007f0B716068639F7B",
-    symbol: "TIG",
   },
   {
     address: "0x060cb087a9730E13aa191f31A6d86bFF8DfcdCC0",
@@ -783,6 +823,18 @@ export default [
     symbol: "DISH",
   },
   {
+    address: "0x9a26F5433671751C3276a065f57e5a02D2817973",
+    symbol: "KEYCAT",
+  },
+  {
+    address: "0xA0aeBd4Ae5F256B72B7D43f67eD934237Adb1AeE",
+    symbol: "BONSAICOIN",
+  },
+  {
+    address: "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA",
+    symbol: "USDbC",
+  },
+  {
     address: "0xd977700eBFd90E143bD1eD1f18430A6047B5B3b0",
     symbol: "TTTest",
   },
@@ -791,20 +843,8 @@ export default [
     symbol: "PEPE",
   },
   {
-    address: "0xA0aeBd4Ae5F256B72B7D43f67eD934237Adb1AeE",
-    symbol: "BONSAICOIN",
-  },
-  {
     address: "0x18297a3D5c4be0b020e58a162D3868B8A5b92362",
     symbol: "APTHV1",
-  },
-  {
-    address: "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA",
-    symbol: "USDbC",
-  },
-  {
-    address: "0x9a26F5433671751C3276a065f57e5a02D2817973",
-    symbol: "KEYCAT",
   },
   {
     address: "0x3B0973B5298Df83B81854eBfA8578d2c4586A20E",
@@ -813,10 +853,6 @@ export default [
   {
     address: "0x012D089446c4098058727DC3CC1F9F1f73CC6B96",
     symbol: "NUGS",
-  },
-  {
-    address: "0x333333C465a19C85f85c6CfbED7B16b0B26E3333",
-    symbol: "ORA",
   },
   {
     address: "0x9e91077EB43C26a92fe8c830A730CF582e011c34",
@@ -839,16 +875,20 @@ export default [
     symbol: "MIGGLES",
   },
   {
+    address: "0x333333C465a19C85f85c6CfbED7B16b0B26E3333",
+    symbol: "ORA",
+  },
+  {
+    address: "0x70737489DFDf1A29b7584d40500d3561bD4Fe196",
+    symbol: "BORED",
+  },
+  {
     address: "0x52b492a33E447Cdb854c7FC19F1e57E8BfA1777D",
     symbol: "PEPE",
   },
   {
     address: "0x2C8C89C442436CC6C0a77943E09c8Daf49Da3161",
     symbol: "ZBU",
-  },
-  {
-    address: "0x70737489DFDf1A29b7584d40500d3561bD4Fe196",
-    symbol: "BORED",
   },
   {
     address: "0x3567D03a958494834C0ec9D5AE602251F6dDB3f6",
@@ -859,8 +899,8 @@ export default [
     symbol: "DOGE",
   },
   {
-    address: "0x3ec2156D4c0A9CBdAB4a016633b7BcF6a8d68Ea2",
-    symbol: "DRB",
+    address: "0xC958E3db092Ce36105C14217BBFa38B90a9C3E78",
+    symbol: "AIRDROP",
   },
   {
     address: "0x566879525B07862708ef162c422eC70CA3FA8244",
@@ -871,12 +911,12 @@ export default [
     symbol: "EG",
   },
   {
-    address: "0x346fAC947bc2e24Ab5D74a8BCa94082C6127B6C0",
-    symbol: "KABOSU",
+    address: "0x2f6c17fa9f9bC3600346ab4e48C0701e1d5962AE",
+    symbol: "Fartcoin",
   },
   {
-    address: "0xC958E3db092Ce36105C14217BBFa38B90a9C3E78",
-    symbol: "AIRDROP",
+    address: "0x346fAC947bc2e24Ab5D74a8BCa94082C6127B6C0",
+    symbol: "KABOSU",
   },
   {
     address: "0x8600afe41B35DaFa72E42Da9D633be48E64fb559",
@@ -885,10 +925,6 @@ export default [
   {
     address: "0x9AC802B60b477CAe004f9938C3b7abE99899E194",
     symbol: "ETHV",
-  },
-  {
-    address: "0x2f6c17fa9f9bC3600346ab4e48C0701e1d5962AE",
-    symbol: "Fartcoin",
   },
   {
     address: "0x96419929d7949D6A801A6909c145C8EEf6A40431",
