@@ -8,6 +8,8 @@ import * as compoundV3 from "./compound/v3/schema"
 import * as convex from "./convex/schema"
 import * as cowSwap from "./cowSwap/schema"
 import * as enzyme from "./enzyme/schema"
+import * as euler from "./euler/schema"
+import * as fluid from "./fluid/schema"
 import * as lido from "./lido/schema"
 import * as myso from "./myso/schema"
 import * as sky from "./sky/schema"
@@ -58,6 +60,8 @@ export const arb1 = {
   aura: aura.arb1,
   balancer_v2: balancerV2.arb1,
   cowswap: cowSwap.arb1,
+  euler: euler.arb1,
+  fluid: fluid.arb1,
   uniswap_v3: uniswapV3.arb1,
 } satisfies ProtocolSchemas
 

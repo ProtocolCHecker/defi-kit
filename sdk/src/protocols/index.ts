@@ -8,6 +8,8 @@ import * as compoundV3 from "./compound/v3"
 import * as convex from "./convex"
 import * as cowSwap from "./cowSwap"
 import * as enzyme from "./enzyme"
+import * as euler from "./euler"
+import * as fluid from "./fluid"
 import * as lido from "./lido"
 import * as myso from "./myso"
 import * as sky from "./sky"
@@ -66,6 +68,8 @@ export const arb1 = annotateAll(
     aura: aura.arb1,
     balancer_v2: balancerV2.arb1,
     cowswap: cowSwap.arb1,
+    euler: euler.arb1,
+    fluid: fluid.arb1,
     uniswap_v3: uniswapV3.arb1,
   },
   "arb1"
