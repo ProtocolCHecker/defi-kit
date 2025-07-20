@@ -19,6 +19,7 @@ import * as stader from "./stader/schema"
 import * as stakeWiseV2 from "./stakeWise/v2/schema"
 import * as stakeWiseV3 from "./stakeWise/v3/schema"
 import * as uniswapV3 from "./uniswap/v3/schema"
+import * as velora from "./velora/schema"
 import { ProtocolSchemas } from "../types"
 
 // group all protocols schemas by chain
@@ -36,6 +37,7 @@ export const eth = {
   enzyme: enzyme.eth,
   lido: lido.eth,
   myso: myso.eth,
+  paraswap: paraSwap.eth,
   sky: sky.eth,
   rocket_pool: rocketPool.eth,
   spark: spark.eth,
@@ -50,6 +52,7 @@ export const gno = {
   aura: aura.gno,
   balancer_v2: balancerV2.gno,
   cowswap: cowSwap.gno,
+  paraswap: paraSwap.gno,
   spark: spark.gno,
   stakewise_v3: stakeWiseV3.gno,
   uniswap_v3: uniswapV3.gno,
@@ -62,6 +65,7 @@ export const arb1 = {
   cowswap: cowSwap.arb1,
   euler: euler.arb1,
   fluid: fluid.arb1,
+  paraswap: paraSwap.arb1,
   uniswap_v3: uniswapV3.arb1,
 } satisfies ProtocolSchemas
 
@@ -77,5 +81,6 @@ export const base = {
   aura: aura.base,
   balancer_v2: balancerV2.base,
   cowswap: cowSwap.base,
+  paraswap: paraSwap.base,
   uniswap_v3: uniswapV3.base,
 } satisfies ProtocolSchemas
