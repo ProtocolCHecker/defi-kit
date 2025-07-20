@@ -273,6 +273,9 @@ export const contracts = {
     cowSwap: {
       orderSigner: "0x23dA9AdE38E4477b23770DeD512fD37b12381FAB",
     },
+    euler: {
+      vault: "0x832ff4011a3164ea76cea06a313ee0b6cd72ba96",
+    },
     fluid: {
       fToken: "0x4A03F37e7d3fC243e3f99341d36f4b829BEe5E03",
     },
