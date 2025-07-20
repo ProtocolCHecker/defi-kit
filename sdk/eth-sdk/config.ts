@@ -273,6 +273,9 @@ export const contracts = {
     cowSwap: {
       orderSigner: "0x23dA9AdE38E4477b23770DeD512fD37b12381FAB",
     },
+    fluid: {
+      fToken: "0x4A03F37e7d3fC243e3f99341d36f4b829BEe5E03",
+    },
     uniswapV3: {
       positionsNft: "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
     },
