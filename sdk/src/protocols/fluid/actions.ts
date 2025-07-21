@@ -15,6 +15,8 @@ export const deposit = ({ fToken }: { fToken: `0x${string}` }) => {
         ...allowErc20Approve([fluidTokenData.fTokenAddress, fluidTokenData.underlyingAddress], [fluidTokenData.fTokenAddress]),
         // Deposit function
         { ...allow.arbitrumOne.fluid.fToken["deposit(uint256,address)"](undefined, c.avatar), targetAddress: fluidTokenData.fTokenAddress },
+        // Redeem function (same as withdraw, but seems to be used in Fluid's UI)
+        { ...allow.arbitrumOne.fluid.fToken["redeem(uint256,address,address)"](undefined, c.avatar, c.avatar), targetAddress: fluidTokenData.fTokenAddress },
         // Withdraw function
         { ...allow.arbitrumOne.fluid.fToken["withdraw(uint256,address,address)"](undefined, c.avatar, c.avatar), targetAddress: fluidTokenData.fTokenAddress }
     ]
