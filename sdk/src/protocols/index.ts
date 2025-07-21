@@ -71,6 +71,7 @@ export const arb1 = annotateAll(
     euler: euler.arb1,
     fluid: fluid.arb1,
     uniswap_v3: uniswapV3.arb1,
+    compound_v3: compoundV3.arb1
   },
   "arb1"
 )
