@@ -6,8 +6,8 @@ import { getWrappedNativeToken, getParaSwapRouter, getParaSwapTokenTransferProxy
 
 export const swap = async (
   options: {
-    sell: (`0x${string}` | "ETH" | "XDAI")[]
-    buy?: (`0x${string}` | "ETH" | "XDAI")[]
+    sell: (`0x${string}` | "ETH")[]
+    buy?: (`0x${string}` | "ETH")[]
     feeAmountBp?: number
   },
   chain: Chain
@@ -38,7 +38,7 @@ export const swap = async (
   const tokenTransferProxy = getParaSwapTokenTransferProxy(chain)
 
   // Handle native token wrapping if needed
-  if (sell.includes("ETH") || sell.includes("XDAI")) {
+  if (sell.includes("ETH")) {
     permissions.push({
       ...allow.mainnet.weth.deposit({ send: true }),
       targetAddress: wrappedNativeToken,
@@ -47,12 +47,12 @@ export const swap = async (
 
   // Convert native tokens to wrapped tokens for sell array
   const updatedSell = sell.map((item) =>
-    item === "ETH" || item === "XDAI" ? wrappedNativeToken : item
+    item === "ETH" ? wrappedNativeToken : item
   ) as `0x${string}`[]
 
   // Convert native tokens for buy array (keep as native for ParaSwap)
   const updatedBuy = buy?.map((item) =>
-    item === "ETH" || item === "XDAI" ? wrappedNativeToken : item
+    item === "ETH" ? wrappedNativeToken : item
   ) as `0x${string}`[] | undefined
 
   // Allow ERC20 approvals for sell tokens to ParaSwap Token Transfer Proxy

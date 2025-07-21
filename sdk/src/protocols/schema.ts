@@ -37,7 +37,6 @@ export const eth = {
   enzyme: enzyme.eth,
   lido: lido.eth,
   myso: myso.eth,
-  paraswap: paraSwap.eth,
   sky: sky.eth,
   rocket_pool: rocketPool.eth,
   spark: spark.eth,
@@ -45,6 +44,7 @@ export const eth = {
   stakewise_v2: stakeWiseV2.eth,
   stakewise_v3: stakeWiseV3.eth,
   uniswap_v3: uniswapV3.eth,
+  velora: velora.eth,
 } satisfies ProtocolSchemas
 
 export const gno = {
@@ -52,7 +52,6 @@ export const gno = {
   aura: aura.gno,
   balancer_v2: balancerV2.gno,
   cowswap: cowSwap.gno,
-  paraswap: paraSwap.gno,
   spark: spark.gno,
   stakewise_v3: stakeWiseV3.gno,
   uniswap_v3: uniswapV3.gno,
@@ -65,8 +64,8 @@ export const arb1 = {
   cowswap: cowSwap.arb1,
   euler: euler.arb1,
   fluid: fluid.arb1,
-  paraswap: paraSwap.arb1,
   uniswap_v3: uniswapV3.arb1,
+  velora: velora.arb1,
 } satisfies ProtocolSchemas
 
 export const oeth = {
@@ -74,6 +73,7 @@ export const oeth = {
   aura: aura.oeth,
   balancer_v2: balancerV2.oeth,
   uniswap_v3: uniswapV3.oeth,
+  velora: velora.oeth,
 } satisfies ProtocolSchemas
 
 export const base = {
@@ -81,6 +81,6 @@ export const base = {
   aura: aura.base,
   balancer_v2: balancerV2.base,
   cowswap: cowSwap.base,
-  paraswap: paraSwap.base,
   uniswap_v3: uniswapV3.base,
+  velora: velora.base,
 } satisfies ProtocolSchemas
