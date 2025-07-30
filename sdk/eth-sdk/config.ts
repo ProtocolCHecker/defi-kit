@@ -168,6 +168,9 @@ export const contracts = {
       pool: "0x8ad599c3A0ff1De082011EFDDc58f1908eb6e6D8", // USDC/ETH 0.3%
       router2: "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
     },
+    velora: {
+      augustusSwapperV6: "0x6A000F20005980200259B80c5102003040001068",
+    },
     dai: "0x6B175474E89094C44Da98b954EedeAC495271d0F",
     usdc: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
     usdt: "0xdAC17F958D2ee523a2206206994597C13D831ec7",
@@ -228,6 +231,9 @@ export const contracts = {
     uniswapV3: {
       positionsNft: "0xAE8fbE656a77519a7490054274910129c9244FA3",
     },
+    velora: {
+      augustusSwapperV6: "0x6A000F20005980200259B80c5102003040001068",
+    },
     comp: "0xDf6FF92bfDC1e8bE45177DC1f4845d391D3ad8fD",
     gno: "0x9C58BAcC331c9aa871AFD802DB6379a98e80CEdb",
     usdc: "0xDDAfbb505ad214D7b80b1f830fcCc89B60fb7A83",
@@ -282,6 +288,9 @@ export const contracts = {
     uniswapV3: {
       positionsNft: "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
     },
+    velora: {
+      augustusSwapperV6: "0x6A000F20005980200259B80c5102003040001068",
+    },
     weth: "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
     usdc: "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
     gatewayRouter: "0x5288c571Fd7aD117beA99bF60FE0846C4E84F933",
@@ -323,6 +332,9 @@ export const contracts = {
     },
     uniswapV3: {
       positionsNft: "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+    },
+    velora: {
+      augustusSwapperV6: "0x6A000F20005980200259B80c5102003040001068",
     },
     weth: "0x4200000000000000000000000000000000000006",
     usdc: "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85",
@@ -366,6 +378,9 @@ export const contracts = {
     },
     uniswapV3: {
       positionsNft: "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+    },
+    velora: {
+      augustusSwapperV6: "0x6A000F20005980200259B80c5102003040001068",
     },
     usdc: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
     weth: "0x4200000000000000000000000000000000000006",
