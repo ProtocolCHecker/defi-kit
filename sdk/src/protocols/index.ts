@@ -19,7 +19,7 @@ import * as stader from "./stader"
 import * as stakeWiseV2 from "./stakeWise/v2"
 import * as stakeWiseV3 from "./stakeWise/v3"
 import * as uniswapV3 from "./uniswap/v3"
-
+import * as velora from "./velora"
 import { annotateAll } from "./annotate"
 
 // group all protocols actions by chain and wrap the functions to the resulting permissions sets are annotated
@@ -45,6 +45,7 @@ export const eth = annotateAll(
     stakewise_v2: stakeWiseV2.eth,
     stakewise_v3: stakeWiseV3.eth,
     uniswap_v3: uniswapV3.eth,
+    velora: velora.eth,
   },
   "eth"
 )
@@ -58,6 +59,7 @@ export const gno = annotateAll(
     spark: spark.gno,
     stakewise_v3: stakeWiseV3.gno,
     uniswap_v3: uniswapV3.gno,
+    velora: velora.gno,
   },
   "gno"
 )
@@ -67,11 +69,12 @@ export const arb1 = annotateAll(
     aave_v3: aaveV3.arb1,
     aura: aura.arb1,
     balancer_v2: balancerV2.arb1,
+    compound_v3: compoundV3.arb1,
     cowswap: cowSwap.arb1,
     euler: euler.arb1,
     fluid: fluid.arb1,
     uniswap_v3: uniswapV3.arb1,
-    compound_v3: compoundV3.arb1
+    velora: velora.arb1,
   },
   "arb1"
 )
@@ -82,6 +85,7 @@ export const oeth = annotateAll(
     aura: aura.oeth,
     balancer_v2: balancerV2.oeth,
     uniswap_v3: uniswapV3.oeth,
+    velora: velora.arb1,
   },
   "oeth"
 )
@@ -93,6 +97,7 @@ export const base = annotateAll(
     balancer_v2: balancerV2.base,
     cowswap: cowSwap.base,
     uniswap_v3: uniswapV3.base,
+    velora: velora.base,
   },
   "base"
 )

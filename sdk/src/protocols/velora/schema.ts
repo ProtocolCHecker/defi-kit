@@ -1,31 +1,30 @@
 import { z } from "zod"
 import { zx } from "../../zx"
 
-// Factory function to create the swap schema based on token type
-const createSwapSchema = (tokenType: "ETH") => {
+// Factory function to create the swapExactAmountOut schema
+const createSwapExactAmountOutSchema = () => {
   return z.object({
-    sell: zx.address().or(z.literal(tokenType)).array(),
-    buy: zx.address().or(z.literal(tokenType)).array().optional(),
-    feeAmountBp: z.number().int().min(0).max(10000).optional(),
+    srcToken: zx.address(),
+    destToken: zx.address(),
   })
 }
 
-// Define schemas for ETH
-const swapEth = createSwapSchema("ETH")
+// Define schemas
+const swapExactAmountOut = createSwapExactAmountOutSchema()
 
 // Export schemas
 export const eth = {
-  swap: swapEth,
+  swap: swapExactAmountOut,
 }
 
 export const oeth = {
-  swap: swapEth,
+  swap: swapExactAmountOut,
 }
 
 export const arb1 = {
-  swap: swapEth,
+  swap: swapExactAmountOut,
 }
 
 export const base = {
-  swap: swapEth,
+  swap: swapExactAmountOut,
 }
