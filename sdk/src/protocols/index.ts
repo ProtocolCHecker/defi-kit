@@ -69,6 +69,7 @@ export const arb1 = annotateAll(
     aave_v3: aaveV3.arb1,
     aura: aura.arb1,
     balancer_v2: balancerV2.arb1,
+    compound_v3: compoundV3.arb1,
     cowswap: cowSwap.arb1,
     euler: euler.arb1,
     fluid: fluid.arb1,
@@ -84,6 +85,7 @@ export const oeth = annotateAll(
     aura: aura.oeth,
     balancer_v2: balancerV2.oeth,
     uniswap_v3: uniswapV3.oeth,
+    velora: velora.arb1,
   },
   "oeth"
 )
