@@ -1,6 +1,7 @@
 import { enzymeBlueVaults } from "./data"
 import { allowErc20Approve } from "../../conditions"
-import { allow, c, Permission } from "zodiac-roles-sdk/kit"
+import { c, Permission } from "zodiac-roles-sdk"
+import { allow } from "zodiac-roles-sdk/kit"
 
 export const deposit = ({vault}: {vault: `0x${string}`}) => {
   const enzymeBlueVaultData = enzymeBlueVaults[vault]
