@@ -82,8 +82,8 @@ const permissions = [
 // Assets: USDC, DAI, USDS, USDT, wstETH, rETH, osETH, ETHx, USDe, sUSDS, sUSDe
 // Description: Both-way swap.
 
- // Allowances for Enzyme Vaults (Gitcoin ETH Vault and Gitcoin Stables vault)
-  allow.enzyme.deposit({vaults: ["0x684ab039b51d1f0d1711e8f643ce12bab3234a9f", "0x39dd8968b472031ca74b1c68ee4dbf58d4982227"]}),
+ // Allowances for Enzyme Blue Vaults (Gitcoin ETH Vault and Gitcoin Stables vault)
+  allow.enzymeBlue.deposit({vaults: ["0x684ab039b51d1f0d1711e8f643ce12bab3234a9f", "0x39dd8968b472031ca74b1c68ee4dbf58d4982227"]}),
 ] 
 
 // Calculates the calls for patching the current role configuration to the new permissions.
@@ -98,7 +98,7 @@ const callsPromise = apply(roleKey, permissions, {
 // Log the JSON that can be uploaded to the Safe Transaction Builder app for execution
 async function logSafeTransactionBuilder(calls: ReturnType<typeof apply>) {
     // Make sure to update this every time. 
-    const description = "Add Enzyme deposits"
+    const description = "Add Enzyme Blue deposits"
     const txBuilderJson = exportToSafeTransactionBuilder(await callsPromise, { description })
     const filenameWithoutExtension = path.basename(__filename, path.extname(__filename))
     const filePath = `${__dirname}/json/txBuilder-${filenameWithoutExtension}.json`

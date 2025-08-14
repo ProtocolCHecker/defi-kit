@@ -11,8 +11,8 @@ const __dirname = path.dirname(__filename)
 const gtc = "0xDe30da39c46104798bB5aA3fe8B9e0e1F348163F"
 
 const permissions = [
-   // Allowances for Enzyme Vaults (Avantgarde DeFi Yield Vault)
-  allow.enzyme.deposit({vaults: ["0x0f41351921ede8e61071f48fed253d96760720dd"]}),
+   // Allowances for Enzyme Blue Vaults (Avantgarde DeFi Yield Vault)
+  allow.enzymeBlue.deposit({vaults: ["0x0f41351921ede8e61071f48fed253d96760720dd"]}),
 
 
     // Take quotes on Myso with GTC .
@@ -32,7 +32,7 @@ const callsPromise = apply(roleKey, permissions, {
 // Log the JSON that can be uploaded to the Safe Transaction Builder app for execution
 async function logSafeTransactionBuilder(calls: ReturnType<typeof apply>) {
     // Make sure to update this every time. 
-    const description = "Add Enzyme and MysoV3"
+    const description = "Add Enzyme Blue and MysoV3"
     const txBuilderJson = exportToSafeTransactionBuilder(await callsPromise, { description })
     const filenameWithoutExtension = path.basename(__filename, path.extname(__filename))
     const filePath = `${__dirname}/json/txBuilder-${filenameWithoutExtension}.json`

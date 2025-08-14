@@ -102,7 +102,7 @@ export const contracts = {
       crvMinter: "0xd061D61a4d941c39E5453435B6345Dc261C2fcE0",
       stakeDepositZap: "0x56C526b0159a258887e0d79ec3a80dfb940d0cD7",
     },
-    enzyme: {
+    enzymeBlue: {
       comptrollerProxy: "0x32A6b94a9eD4956d9C1918E8C18677821374b86c"
     },
     lido: {
