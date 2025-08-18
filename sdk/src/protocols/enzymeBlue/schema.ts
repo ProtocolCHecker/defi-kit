@@ -1,16 +1,17 @@
-import { ProtocolSchema } from "../../types"
+import { z } from "zod"
+import { zx } from "../../zx"
 
-export const eth: ProtocolSchema = {
-  enzymeBlue: {
-    deposit: {
-      description: "Deposit assets into Enzyme Blue vaults",
-      parameters: {
-        vaults: {
-          type: "array",
-          items: { type: "string", pattern: "^0x[a-fA-F0-9]{40}$" },
-          description: "Array of vault addresses to deposit into"
-        }
-      }
-    }
-  }
+// Factory function to create the deposit schema
+const createDepositSchema = () => {
+  return z.object({
+    vaults: z.array(zx.address()),
+  })
+}
+
+// Define schemas
+const deposit = createDepositSchema()
+
+// Export schemas
+export const eth = {
+  deposit,
 }
