@@ -8,12 +8,9 @@ export const deposit = ({ vault, asset }: { vault: `0x${string}`, asset: `0x${st
   const permissions: Permission[] = [
     // Approve underlying asset for deposits and approve shares token (vault) for withdrawals/redeems
     ...allowErc20Approve([asset, vault], [vault]),
-    // ERC4626 deposit(uint256 assets, address receiver)
-    { ...allow.mainnet.morpho.vault["deposit(uint256,address)"](undefined, c.avatar), targetAddress: vault },
-    // ERC4626 withdraw(uint256 assets, address receiver, address owner)
-    { ...allow.mainnet.morpho.vault["withdraw(uint256,address,address)"](undefined, c.avatar, c.avatar), targetAddress: vault },
-    // ERC4626 redeem(uint256 shares, address receiver, address owner)
-    { ...allow.mainnet.morpho.vault["redeem(uint256,address,address)"](undefined, c.avatar, c.avatar), targetAddress: vault },
+    { ...allow.mainnet.morpho.vault.deposit(undefined, c.avatar), targetAddress: vault },
+    { ...allow.mainnet.morpho.vault.withdraw(undefined, c.avatar, c.avatar), targetAddress: vault },
+    { ...allow.mainnet.morpho.vault.redeem(undefined, c.avatar, c.avatar), targetAddress: vault },
   ]
 
   return permissions
@@ -23,12 +20,9 @@ export const depositArb1 = ({ vault, asset }: { vault: `0x${string}`, asset: `0x
   const permissions: Permission[] = [
     // Approve underlying asset for deposits and approve shares token (vault) for withdrawals/redeems
     ...allowErc20Approve([asset, vault], [vault]),
-    // ERC4626 deposit(uint256 assets, address receiver)
-    { ...allow.arbitrumOne.morpho.vault["deposit(uint256,address)"](undefined, c.avatar), targetAddress: vault },
-    // ERC4626 withdraw(uint256 assets, address receiver, address owner)
-    { ...allow.arbitrumOne.morpho.vault["withdraw(uint256,address,address)"](undefined, c.avatar, c.avatar), targetAddress: vault },
-    // ERC4626 redeem(uint256 shares, address receiver, address owner)
-    { ...allow.arbitrumOne.morpho.vault["redeem(uint256,address,address)"](undefined, c.avatar, c.avatar), targetAddress: vault },
+    { ...allow.arbitrumOne.morpho.vault.deposit(undefined, c.avatar), targetAddress: vault},
+    { ...allow.arbitrumOne.morpho.vault.withdraw(undefined, c.avatar, c.avatar), targetAddress: vault },
+    { ...allow.arbitrumOne.morpho.vault.redeem(undefined, c.avatar, c.avatar), targetAddress: vault },
   ]
 
   return permissions
