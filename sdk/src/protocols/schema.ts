@@ -12,6 +12,7 @@ import * as euler from "./euler/schema"
 import * as fluid from "./fluid/schema"
 import * as lido from "./lido/schema"
 import * as myso from "./myso/schema"
+import * as morpho from "./morpho/schema"
 import * as sky from "./sky/schema"
 import * as rocketPool from "./rocketPool/schema"
 import * as spark from "./spark/schema"
@@ -36,6 +37,7 @@ export const eth = {
   cowswap: cowSwap.eth,
   enzyme: enzyme.eth,
   lido: lido.eth,
+  morpho: morpho.eth,
   myso: myso.eth,
   sky: sky.eth,
   rocket_pool: rocketPool.eth,
@@ -61,6 +63,7 @@ export const arb1 = {
   aave_v3: aaveV3.arb1,
   aura: aura.arb1,
   balancer_v2: balancerV2.arb1,
+  morpho: morpho.eth, // same schema shape as eth
   cowswap: cowSwap.arb1,
   euler: euler.arb1,
   fluid: fluid.arb1,
