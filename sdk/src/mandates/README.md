@@ -8,3 +8,5 @@ npm install -g tsx
 
 ```
 tsx ./src/mandates/[FILE_NAME].ts
+
+The JSON can then be uploaded to the Safe Transaction Builder app for execution.
