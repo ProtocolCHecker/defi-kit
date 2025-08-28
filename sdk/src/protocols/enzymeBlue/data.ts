@@ -1,6 +1,6 @@
-import { EnzymeVaultData } from "./types";
+import { EnzymeBlueVaultData } from "./types";
 
-export const enzymeVaults: Record<`0x${string}`, EnzymeVaultData> = {
+export const enzymeBlueVaults: Record<`0x${string}`, EnzymeBlueVaultData> = {
     '0x684ab039b51d1f0d1711e8f643ce12bab3234a9f' : {
         vaultAddress: '0x684ab039b51d1f0d1711e8f643ce12bab3234a9f',
         comptrollerAddress: '0x64dC11FE1083899852E9Ab7d231113b3aEc7dea5',

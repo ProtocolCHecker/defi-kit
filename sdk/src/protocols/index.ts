@@ -7,7 +7,8 @@ import * as compoundV2 from "./compound/v2"
 import * as compoundV3 from "./compound/v3"
 import * as convex from "./convex"
 import * as cowSwap from "./cowSwap"
-import * as enzyme from "./enzyme"
+import * as enzymeBlue from "./enzymeBlue"
+import * as enzymeOnyx from "./enzymeOnyx"
 import * as euler from "./euler"
 import * as fluid from "./fluid"
 import * as lido from "./lido"
@@ -36,7 +37,7 @@ export const eth = annotateAll(
     compound_v3: compoundV3.eth,
     convex: convex.eth,
     cowswap: cowSwap.eth,
-    enzyme: enzyme.eth,
+    enzymeBlue: enzymeBlue.eth,
     lido: lido.eth,
     morpho: morpho.eth,
     myso: myso.eth,
@@ -73,6 +74,7 @@ export const arb1 = annotateAll(
     balancer_v2: balancerV2.arb1,
     morpho: morpho.arb1,
     cowswap: cowSwap.arb1,
+    enzymeOnyx: enzymeOnyx.arb1,
     euler: euler.arb1,
     fluid: fluid.arb1,
     uniswap_v3: uniswapV3.arb1,
@@ -98,6 +100,7 @@ export const base = annotateAll(
     aura: aura.base,
     balancer_v2: balancerV2.base,
     cowswap: cowSwap.base,
+    enzymeOnyx: enzymeOnyx.base,
     uniswap_v3: uniswapV3.base,
     velora: velora.base,
   },

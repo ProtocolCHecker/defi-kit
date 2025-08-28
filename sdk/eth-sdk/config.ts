@@ -102,7 +102,7 @@ export const contracts = {
       crvMinter: "0xd061D61a4d941c39E5453435B6345Dc261C2fcE0",
       stakeDepositZap: "0x56C526b0159a258887e0d79ec3a80dfb940d0cD7",
     },
-    enzyme: {
+    enzymeBlue: {
       comptrollerProxy: "0x32A6b94a9eD4956d9C1918E8C18677821374b86c"
     },
     lido: {
@@ -385,6 +385,10 @@ export const contracts = {
     },
     velora: {
       augustusSwapperV6: "0x6A000F20005980200259B80c5102003040001068",
+    },
+    enzymeOnyx: {
+      erc7540LikeDepositQueue: "0x7cbf3bce21c4570393feb1887bcab21a52f157ed",
+      erc7540LikeRedeemQueue: "0x34b2abf140fdb79f127d262c3ab23c2c2f892be9"
     },
     usdc: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
     weth: "0x4200000000000000000000000000000000000006",

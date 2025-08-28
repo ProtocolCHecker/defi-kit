@@ -7,7 +7,8 @@ import * as compoundV2 from "./compound/v2/schema"
 import * as compoundV3 from "./compound/v3/schema"
 import * as convex from "./convex/schema"
 import * as cowSwap from "./cowSwap/schema"
-import * as enzyme from "./enzyme/schema"
+import * as enzymeBlue from "./enzymeBlue/schema"
+import * as enzymeOnyx from "./enzymeOnyx/schema"
 import * as euler from "./euler/schema"
 import * as fluid from "./fluid/schema"
 import * as lido from "./lido/schema"
@@ -35,7 +36,7 @@ export const eth = {
   compound_v3: compoundV3.eth,
   convex: convex.eth,
   cowswap: cowSwap.eth,
-  enzyme: enzyme.eth,
+  enzymeBlue: enzymeBlue.eth,
   lido: lido.eth,
   morpho: morpho.eth,
   myso: myso.eth,
@@ -84,6 +85,7 @@ export const base = {
   aura: aura.base,
   balancer_v2: balancerV2.base,
   cowswap: cowSwap.base,
+  enzymeOnyx: enzymeOnyx.base,
   uniswap_v3: uniswapV3.base,
   velora: velora.base,
 } satisfies ProtocolSchemas
