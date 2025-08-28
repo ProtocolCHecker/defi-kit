@@ -74,6 +74,7 @@ export const arb1 = annotateAll(
     balancer_v2: balancerV2.arb1,
     morpho: morpho.arb1,
     cowswap: cowSwap.arb1,
+    enzymeOnyx: enzymeOnyx.arb1,
     euler: euler.arb1,
     fluid: fluid.arb1,
     uniswap_v3: uniswapV3.arb1,
