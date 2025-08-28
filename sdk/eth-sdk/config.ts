@@ -122,6 +122,7 @@ export const contracts = {
     },
     morpho: {
       morphoBlue: "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+      vault: "0x5b56F90340dBAa6a8693DADb141D620f0e154fE6",
     },
     myso: {
       router: '0x70B4B4991B21AC596CB9bC416B21f4B848E24ac5',
@@ -244,6 +245,9 @@ export const contracts = {
     hopDaiWrapper: "0x6C928f435d1F3329bABb42d69CCF043e3900EcF1",
   },
   arbitrumOne: {
+    morpho: {
+      vault: "0x64A651D825FC70Ebba88f2E1BAD90be9A496C4b9",
+    },
     aaveV3: {
       poolV3: "0x794a61358D6845594F94dc1DB02A252b5b4814aD",
       wrappedTokenGatewayV3: "0x5283BEcEd7ADF6D003225C13896E536f2D4264FF",

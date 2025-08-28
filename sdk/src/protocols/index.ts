@@ -16,6 +16,7 @@ import * as myso from "./myso"
 import * as sky from "./sky"
 import * as rocketPool from "./rocketPool"
 import * as spark from "./spark"
+import * as morpho from "./morpho"
 import * as stader from "./stader"
 import * as stakeWiseV2 from "./stakeWise/v2"
 import * as stakeWiseV3 from "./stakeWise/v3"
@@ -38,6 +39,7 @@ export const eth = annotateAll(
     cowswap: cowSwap.eth,
     enzymeBlue: enzymeBlue.eth,
     lido: lido.eth,
+    morpho: morpho.eth,
     myso: myso.eth,
     sky: sky.eth,
     rocket_pool: rocketPool.eth,
@@ -70,6 +72,7 @@ export const arb1 = annotateAll(
     aave_v3: aaveV3.arb1,
     aura: aura.arb1,
     balancer_v2: balancerV2.arb1,
+    morpho: morpho.arb1,
     cowswap: cowSwap.arb1,
     euler: euler.arb1,
     fluid: fluid.arb1,
