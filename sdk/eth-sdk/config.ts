@@ -388,7 +388,10 @@ export const contracts = {
     },
     enzymeOnyx: {
       erc7540LikeDepositQueue: "0x7cbf3bce21c4570393feb1887bcab21a52f157ed",
-      erc7540LikeRedeemQueue: "0x34b2abf140fdb79f127d262c3ab23c2c2f892be9"
+      erc7540LikeRedeemQueue: "0x34b2abf140fdb79f127d262c3ab23c2c2f892be9",
+      feeHandler: "0x4334f73f14acd7b7e2773e3ea07437a29c66c723",
+      shares: "0xb916e1db883a517336fb66d990eb57694bc72816",
+      valuationHandler: "0x2f96ec120c27cde483aa11d032e565c78876eec1"
     },
     usdc: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
     weth: "0x4200000000000000000000000000000000000006",
