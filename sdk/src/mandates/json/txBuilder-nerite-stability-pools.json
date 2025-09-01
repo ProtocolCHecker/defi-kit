@@ -1,0 +1,464 @@
+{
+  "version": "1.0",
+  "chainId": "42161",
+  "createdAt": 1756475178351,
+  "meta": {
+    "name": "Update role permissions",
+    "description": "Arbitrum: Complete Nerite Protocol permissions for wstETH and rsETH markets - Stability Pools + Trove operations",
+    "txBuilderVersion": "1.16.2"
+  },
+  "transactions": [
+    {
+      "to": "0x000000000000cd17345801aa8147b8D3950260FF",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "string",
+            "name": "content",
+            "type": "string"
+          },
+          {
+            "internalType": "string",
+            "name": "tag",
+            "type": "string"
+          }
+        ],
+        "name": "post",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "content": "{\"rolesMod\":\"0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4\",\"roleKey\":\"0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000\",\"removeAnnotations\":[\"https://kit.karpatkey.com/api/v1/permissions/arb1/nerite/createTrove?\",\"https://kit.karpatkey.com/api/v1/permissions/arb1/nerite/closeTrove?\",\"https://kit.karpatkey.com/api/v1/permissions/arb1/nerite/adjustInterestRate?\"]}",
+        "tag": "ROLES_PERMISSION_ANNOTATION"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes4",
+            "name": "selector",
+            "type": "bytes4"
+          },
+          {
+            "internalType": "struct ConditionFlat[]",
+            "name": "conditions",
+            "type": "tuple[]",
+            "components": [
+              {
+                "internalType": "uint8",
+                "name": "parent",
+                "type": "uint8"
+              },
+              {
+                "internalType": "enum AbiType",
+                "name": "paramType",
+                "type": "uint8"
+              },
+              {
+                "internalType": "enum Operator",
+                "name": "operator",
+                "type": "uint8"
+              },
+              {
+                "internalType": "bytes",
+                "name": "compValue",
+                "type": "bytes"
+              }
+            ]
+          },
+          {
+            "internalType": "enum ExecutionOptions",
+            "name": "options",
+            "type": "uint8"
+          }
+        ],
+        "name": "scopeFunction",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0x4ecf61a6c2FaB8A047CEB3B3B263B401763e9D49",
+        "selector": "0x095ea7b3",
+        "conditions": "[[\"0\",\"5\",\"5\",\"0x\"],[\"0\",\"0\",\"2\",\"0x\"],[\"1\",\"1\",\"16\",\"0x0000000000000000000000005a6fbd7bb05dbec02d8cd4214ecc48ea1c91cbce\"],[\"1\",\"1\",\"16\",\"0x0000000000000000000000006471b1aef6447ce94c32428809adb3d364faf37e\"],[\"1\",\"1\",\"16\",\"0x000000000000000000000000a5556bcefaa317776fa62fcc30e37502a0f95e30\"],[\"1\",\"1\",\"16\",\"0x000000000000000000000000afb439c47b3f518a7d8ef3b82f70df30d84e51ee\"],[\"1\",\"1\",\"16\",\"0x000000000000000000000000cd94b16e9a126fe61c944b1de024681fcfe05c4b\"],[\"1\",\"1\",\"16\",\"0x000000000000000000000000ec20127b9db56ed02f64bfa1088a6ce4a6757380\"]]",
+        "options": "0"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          }
+        ],
+        "name": "scopeTarget",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0xAfB439c47b3F518a7d8EF3b82F70dF30d84e51EE"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes4",
+            "name": "selector",
+            "type": "bytes4"
+          },
+          {
+            "internalType": "enum ExecutionOptions",
+            "name": "options",
+            "type": "uint8"
+          }
+        ],
+        "name": "allowFunction",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0xAfB439c47b3F518a7d8EF3b82F70dF30d84e51EE",
+        "selector": "0xaeb4b970",
+        "options": "0"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes4",
+            "name": "selector",
+            "type": "bytes4"
+          },
+          {
+            "internalType": "enum ExecutionOptions",
+            "name": "options",
+            "type": "uint8"
+          }
+        ],
+        "name": "allowFunction",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0xAfB439c47b3F518a7d8EF3b82F70dF30d84e51EE",
+        "selector": "0xcfddf5f5",
+        "options": "0"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          }
+        ],
+        "name": "scopeTarget",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0x4186BFC76E2E237523CBC30FD220FE055156b41F"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes4",
+            "name": "selector",
+            "type": "bytes4"
+          },
+          {
+            "internalType": "struct ConditionFlat[]",
+            "name": "conditions",
+            "type": "tuple[]",
+            "components": [
+              {
+                "internalType": "uint8",
+                "name": "parent",
+                "type": "uint8"
+              },
+              {
+                "internalType": "enum AbiType",
+                "name": "paramType",
+                "type": "uint8"
+              },
+              {
+                "internalType": "enum Operator",
+                "name": "operator",
+                "type": "uint8"
+              },
+              {
+                "internalType": "bytes",
+                "name": "compValue",
+                "type": "bytes"
+              }
+            ]
+          },
+          {
+            "internalType": "enum ExecutionOptions",
+            "name": "options",
+            "type": "uint8"
+          }
+        ],
+        "name": "scopeFunction",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0x4186BFC76E2E237523CBC30FD220FE055156b41F",
+        "selector": "0x095ea7b3",
+        "conditions": "[[\"0\",\"5\",\"5\",\"0x\"],[\"0\",\"1\",\"16\",\"0x0000000000000000000000005a6fbd7bb05dbec02d8cd4214ecc48ea1c91cbce\"]]",
+        "options": "0"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          }
+        ],
+        "name": "scopeTarget",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0x5a6FBd7bb05DbEc02d8cD4214EcC48ea1C91cBCe"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes4",
+            "name": "selector",
+            "type": "bytes4"
+          },
+          {
+            "internalType": "enum ExecutionOptions",
+            "name": "options",
+            "type": "uint8"
+          }
+        ],
+        "name": "allowFunction",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0x5a6FBd7bb05DbEc02d8cD4214EcC48ea1C91cBCe",
+        "selector": "0xf926c2d2",
+        "options": "0"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes4",
+            "name": "selector",
+            "type": "bytes4"
+          },
+          {
+            "internalType": "enum ExecutionOptions",
+            "name": "options",
+            "type": "uint8"
+          }
+        ],
+        "name": "allowFunction",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0x5a6FBd7bb05DbEc02d8cD4214EcC48ea1C91cBCe",
+        "selector": "0xa89efd8c",
+        "options": "0"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          }
+        ],
+        "name": "scopeTarget",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0xa5556bcEfaa317776fa62fCC30E37502a0F95E30"
+      }
+    },
+    {
+      "to": "0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "roleKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "targetAddress",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes4",
+            "name": "selector",
+            "type": "bytes4"
+          },
+          {
+            "internalType": "enum ExecutionOptions",
+            "name": "options",
+            "type": "uint8"
+          }
+        ],
+        "name": "allowFunction",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "roleKey": "0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000",
+        "targetAddress": "0xa5556bcEfaa317776fa62fCC30E37502a0F95E30",
+        "selector": "0x26f4e252",
+        "options": "0"
+      }
+    },
+    {
+      "to": "0x000000000000cd17345801aa8147b8D3950260FF",
+      "value": "0",
+      "contractMethod": {
+        "inputs": [
+          {
+            "internalType": "string",
+            "name": "content",
+            "type": "string"
+          },
+          {
+            "internalType": "string",
+            "name": "tag",
+            "type": "string"
+          }
+        ],
+        "name": "post",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "content": "{\"rolesMod\":\"0x99c9aFcF82bCFd72d313943d526D175C60Bf5Ff4\",\"roleKey\":\"0x6e65726974652d73746162696c6974792d706f6f6c7300000000000000000000\",\"addAnnotations\":[{\"schema\":\"https://kit.karpatkey.com/api/v1/openapi.json\",\"uris\":[\"https://kit.karpatkey.com/api/v1/permissions/arb1/nerite/deposit?pools=0xafb439c47b3f518a7d8ef3b82f70df30d84e51ee\",\"https://kit.karpatkey.com/api/v1/permissions/arb1/nerite/withdraw?pools=0xafb439c47b3f518a7d8ef3b82f70df30d84e51ee\",\"https://kit.karpatkey.com/api/v1/permissions/arb1/nerite/createTrove?markets=wstETH%2CrsETH\",\"https://kit.karpatkey.com/api/v1/permissions/arb1/nerite/closeTrove?markets=wstETH%2CrsETH\",\"https://kit.karpatkey.com/api/v1/permissions/arb1/nerite/adjustInterestRate?markets=wstETH%2CrsETH\"]}]}",
+        "tag": "ROLES_PERMISSION_ANNOTATION"
+      }
+    }
+  ]
+}
