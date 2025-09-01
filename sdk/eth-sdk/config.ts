@@ -1,4 +1,4 @@
-import { EthSdkConfig, defineConfig } from "@gnosis-guild/eth-sdk"
+import { defineConfig } from "@gnosis-guild/eth-sdk"
 
 export const contracts = {
   mainnet: {
@@ -295,6 +295,17 @@ export const contracts = {
     velora: {
       augustusSwapperV6: "0x6A000F20005980200259B80c5102003040001068",
     },
+    nerite: {
+      wstETHStabilityPool: "0xcd94b16e9a126fe61c944b1de024681fcfe05c4b",
+      usndToken: "0x4ecf61a6c2fab8a047ceb3b3b263b401763e9d49",
+      gasCompZapper: "0x6471b1aef6447ce94c32428809adb3d364faf37e",
+      borrowerOperations: "0xec20127b9db56ed02f64bfa1088a6ce4a6757380",
+      wstETHToken: "0x5979d7b546e38e414f7e9822514be443a4800529",
+      rsETHStabilityPool: "0xafb439c47b3f518a7d8ef3b82f70df30d84e51ee",
+      rsETHToken: "0x4186BFC76E2E237523CBC30FD220FE055156b41F",
+      rsETHGasCompZapper: "0x5a6fbd7bb05dbec02d8cd4214ecc48ea1c91cbce",
+      rsETHBorrowerOperations: "0xa5556bcefaa317776fa62fcc30e37502a0f95e30",
+    },
     weth: "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
     usdc: "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
     gatewayRouter: "0x5288c571Fd7aD117beA99bF60FE0846C4E84F933",
@@ -390,7 +401,7 @@ export const contracts = {
     weth: "0x4200000000000000000000000000000000000006",
     l2HopCctp: "0xe7F40BF16AB09f4a6906Ac2CAA4094aD2dA48Cc2",
   },
-} as const satisfies EthSdkConfig["contracts"]
+} as const
 
 export default defineConfig({
   rpc: {
