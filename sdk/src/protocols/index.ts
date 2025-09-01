@@ -17,6 +17,7 @@ import * as sky from "./sky"
 import * as rocketPool from "./rocketPool"
 import * as spark from "./spark"
 import * as morpho from "./morpho"
+import * as nerite from "./nerite"
 import * as stader from "./stader"
 import * as stakeWiseV2 from "./stakeWise/v2"
 import * as stakeWiseV3 from "./stakeWise/v3"
@@ -73,6 +74,7 @@ export const arb1 = annotateAll(
     aura: aura.arb1,
     balancer_v2: balancerV2.arb1,
     morpho: morpho.arb1,
+    nerite: nerite.arb1,
     cowswap: cowSwap.arb1,
     enzymeOnyx: enzymeOnyx.arb1,
     euler: euler.arb1,

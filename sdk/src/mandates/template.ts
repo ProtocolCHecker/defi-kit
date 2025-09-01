@@ -34,6 +34,9 @@ const fluidUsdcFTokens: `0x${string}`[] = ["0x1A996cb54bb95462040408C06122D45D6C
 // You can pass symbol or address. Using address avoids special symbols.
 const aaveV3Tokens = ["USDC"] as ("USDC")[] // USDC symbol
 
+// Nerite Stability Pools (for USND deposits)
+const neriteStabilityPools: `0x${string}`[] = ["0xcd94b16e9a126fe61c944b1de024681fcfe05c4b"] // wstETH pool
+
 // ================================================
 // Compose permissions (all available protocols)
 // ================================================
@@ -47,6 +50,10 @@ allow.fluid.deposit({ fTokens: fluidUsdcFTokens }),
 
 // Aave v3 deposit (USDC)
 allow.aave_v3.deposit({ targets: aaveV3Tokens }),
+
+// Nerite Stability Pool deposit and withdraw (USND)
+allow.nerite.deposit({ pools: neriteStabilityPools }),
+allow.nerite.withdraw({ pools: neriteStabilityPools }),
 ]
 
 // ================================================

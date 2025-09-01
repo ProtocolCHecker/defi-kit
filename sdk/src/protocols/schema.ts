@@ -14,6 +14,7 @@ import * as fluid from "./fluid/schema"
 import * as lido from "./lido/schema"
 import * as myso from "./myso/schema"
 import * as morpho from "./morpho/schema"
+import * as nerite from "./nerite/schema"
 import * as sky from "./sky/schema"
 import * as rocketPool from "./rocketPool/schema"
 import * as spark from "./spark/schema"
@@ -65,6 +66,7 @@ export const arb1 = {
   aura: aura.arb1,
   balancer_v2: balancerV2.arb1,
   morpho: morpho.eth, // same schema shape as eth
+  nerite: nerite.arb1,
   cowswap: cowSwap.arb1,
   euler: euler.arb1,
   fluid: fluid.arb1,
